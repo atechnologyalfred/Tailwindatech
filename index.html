@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind css</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#f4f6f8] ">
+
+  <div class=" sm:flex relative sm:gap-4  h-screen">
+
+  <aside class=" h-[30%] p-[4rem] sm:p-4  sm:left-0 sm:max-w-72 sm:top-0 sm:h-screen bg-white shadow-sm">
+    <h1 class="uppercase font-semibold tracking-widest">Todolist(create, read, update, and delete)</h1>
+    <button class=" cursor-pointer hover:opacity-[0.9] bg-[#16a34a] px-4 py-2 mt-2 rounded-lg font-semibold text-white">Login</button>
+    <button class=" cursor-pointer hover:opacity-[0.9] bg-[#dc2727] px-4 py-2 mt-2 rounded-lg font-semibold text-white">Register</button>
+  </aside>
+  <!-- <div class="w-100 bg-red-500">info</div> -->
+   
+  <main class="flex-1 p-4 ">
+  <form class="bg-white shadow-sm   flex flex-col justify-center  p-8 gap-3 mt-4 ">
+    <input  id="description" class=" px-4 py-2 bg-white rounded-lg  border border-stone-400 border-2 focus:outline-[#2563eb22]" type="text" placeholder="descript your task">
+    <input class="px-4 py-2 bg-white rounded-lg  border border-stone-400 border-2 focus:outline-[#2563eb22]" type="date" placeholder="choose date">
+    <input class="px-4 py-2 bg-white rounded-lg  border border-stone-400 border-2 focus:outline-[#2563eb22]" type="time" placeholder="choose your time">
+    <button class="bg-[#16a34a] px-4 py-2 text-white text-lg border border-stone-400 border-2 focus:outline-[#2563eb22] cursor-pointer hover:opacity-[0.9] uppercase" id="btn">Add to list</button>
+  </form>
+  <div class="h-[30%] p-4">
+    <h2 class="uppercase font-bold tracking-wider text-xl text-left">List of your todos</h2>
+    <table class="w-full">
+      <thead>
+        <tr>
+          <th class="bg-[#2563eb] border-b p-1 border-b-[#ccc] text-white ">S/N</th>
+          <th class="bg-[#2563eb] border-b p-1 border-b-[#ccc]  text-white">DESCRIPTION</th>
+          <th class="bg-[#2563eb] border-b p-1 border-b-[#ccc]  text-white" >DATE</th>
+          <th class="bg-[#2563eb] border-b p-1 border-b-[#ccc] text-white " >TIME</th>
+          <th class="bg-[#2563eb] border-b p-1 border-b-[#ccc] text-white  "  >ACTION</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- daily task goes here -->
+      </tbody>
+    </table>
+  </div>
+  </main>
+
+  </div>
+<script src="script.js"></script>
+</body>
+
+</html>
